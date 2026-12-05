@@ -154,11 +154,10 @@ var swiper = new Swiper( ".gallery", {
 
 
 // gallery 
-$( "[data-fancybox='gallery']" ).fancybox( {
-    loop: true,        // loop images
-    buttons: [ "zoom", "slideShow", "thumbs", "close" ], // toolbar
-    animationEffect: "zoom-in-out"
-} );
+// @fancyapps/ui (v5+) has no jQuery plugin: $(...).fancybox threw here on every page and stopped the rest of this file (tabs etc.).
+if ( window.Fancybox ) {
+    Fancybox.bind( "[data-fancybox='gallery']", { Carousel: { infinite: true } } );
+}
 
 
 $( document ).ready( function () {
