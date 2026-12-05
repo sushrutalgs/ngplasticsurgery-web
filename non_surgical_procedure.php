@@ -122,7 +122,7 @@ include('header.php'); ?>
     <div class="container">
         <div class="row">
             <div class="col-12">
-                <label class="bredcarm-title"><?php echo trim(stripslashes($product_data['product_name']));?></label>
+                <h1 style="font-size:35px;"><label class="bredcarm-title"><?php echo trim(stripslashes($product_data['product_name']));?></label></h1>
                 <ul>
                     <li class="active"><a href="<?php echo Site_Url; ?>">Home</a></li>
                     <li>/</li>
