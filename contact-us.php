@@ -42,6 +42,11 @@ if (isset($_POST['submit'])) {
       <meta name="google-site-verification" content="lfUxey5pvQEF-u1zIbF1J5iLOjmjuGek8cUKlFFiwdc" />
       
 <link rel="canonical" href="https://www.ngplasticsurgery.in/contact-us" />
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NG Plastic Surgery">
+<meta property="og:title" content="Contact Dr. Neel Gupta – NG Plastic Surgery Ahmedabad">
+<meta property="og:url" content="https://www.ngplasticsurgery.in/contact-us">
+<meta property="og:image" content="https://www.ngplasticsurgery.in/image/transform-img.webp">
 <?php include('header.php'); ?>
 
 

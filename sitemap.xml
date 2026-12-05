@@ -298,11 +298,6 @@
        <priority>0.8000</priority>
   </url>
   <url>
-       <loc>https://www.ngplasticsurgery.in/surgical-procedure.php</loc>
-       <lastmod>2026-10-12T12:41:09+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
        <loc>https://www.ngplasticsurgery.in/blog/rhinoplasty-nose-job-in-ahmedabad-cost-recovery</loc>
        <lastmod>2026-10-03T02:30:00+00:00</lastmod>
        <priority>0.8000</priority>
@@ -315,11 +310,6 @@
   <url>
        <loc>https://www.ngplasticsurgery.in/blog/liposuction-vs-tummy-tuck</loc>
        <lastmod>2026-09-01T02:30:00+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://www.ngplasticsurgery.in/doctors-appoinment.php</loc>
-       <lastmod>2026-10-12T12:41:09+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
@@ -496,5 +486,17 @@
        <loc>https://www.ngplasticsurgery.in/blog/how-many-grafts-do-you-need-understanding-hair-density-for-transplants</loc>
        <lastmod>2025-12-08T18:30:00+00:00</lastmod>
        <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://www.ngplasticsurgery.in/blog/how-to-choose-best-hair-transplant-ahmedabad</loc>
+       <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+       <loc>https://www.ngplasticsurgery.in/blog/best-tummy-tuck-surgeon-in-ahmedabad</loc>
+       <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+       <loc>https://www.ngplasticsurgery.in/blog/tummy-tuck-cost-in-ahmedabad-2026</loc>
+       <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>

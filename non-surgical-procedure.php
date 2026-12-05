@@ -1,5 +1,6 @@
 <?php include('header-top.php'); ?>
 <title>Non-Surgical Procedures | NG Plastic Surgery</title>
+<link rel="canonical" href="https://www.ngplasticsurgery.in/non-surgical-procedure">
 <meta name="description" content="Explore safe and effective non-surgical treatments at NG Plastic Surgery, including acne scar care, Botox, and dermal fillers for natural, youthful enhancement." />
  <meta property="og:locale" content="en_US" />
       <meta property="og:type" content="website" />
@@ -24,7 +25,7 @@
     <div class="container">
         <div class="row">
             <div class="col-12">
-                <label class="bredcarm-title">Non-Surgical Procedure</label>
+                <h1 style="font-size:35px;"><label class="bredcarm-title">Non-Surgical Procedure</label></h1>
                 <ul>
                     <li class="active"><a href="/">Home</a></li>
                     <li>/</li>

@@ -1,12 +1,22 @@
 <?php include('header-top.php'); ?>
-<title>Surgical Procedure - NG Plastic Surgery</title>
+<title>Surgical Procedures in Ahmedabad | NG Plastic Surgery</title>
+<meta name="description" content="Cosmetic and reconstructive surgery in Ahmedabad by Dr. Neel Gupta: rhinoplasty, liposuction, tummy tuck, breast surgery, gynecomastia, hair transplant and more.">
+<link rel="canonical" href="https://www.ngplasticsurgery.in/surgical-procedure">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NG Plastic Surgery">
+<meta property="og:title" content="Surgical Procedures in Ahmedabad | NG Plastic Surgery">
+<meta property="og:description" content="Cosmetic and reconstructive surgery in Ahmedabad by Dr. Neel Gupta: rhinoplasty, liposuction, tummy tuck, breast surgery, gynecomastia, hair transplant and more.">
+<meta property="og:url" content="https://www.ngplasticsurgery.in/surgical-procedure">
+<meta property="og:image" content="https://www.ngplasticsurgery.in/image/transform-img.webp">
+<meta name="twitter:card" content="summary_large_image">
+
 <?php include('header.php'); ?>
 
 <section class="bredcram_wrapper">
     <div class="container">
         <div class="row">
             <div class="col-12">
-                <label class="bredcarm-title">Surgical Procedure</label>
+                <h1 style="font-size:35px;"><label class="bredcarm-title">Surgical Procedure</label></h1>
                 <ul>
                     <li class="active"><a href="/">Home</a></li>
                     <li>/</li>

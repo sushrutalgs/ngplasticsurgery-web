@@ -1,12 +1,22 @@
 <?php include('header-top.php'); ?>
-<title>Testimonial - NG Plastic Surgery</title>
+<title>Patient Testimonials | NG Plastic Surgery Ahmedabad</title>
+<meta name="description" content="Read what patients say about their surgical and non-surgical treatment with Dr. Neel Gupta at NG Plastic Surgery, Ahmedabad.">
+<link rel="canonical" href="https://www.ngplasticsurgery.in/testimonial">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NG Plastic Surgery">
+<meta property="og:title" content="Patient Testimonials | NG Plastic Surgery Ahmedabad">
+<meta property="og:description" content="Read what patients say about their surgical and non-surgical treatment with Dr. Neel Gupta at NG Plastic Surgery, Ahmedabad.">
+<meta property="og:url" content="https://www.ngplasticsurgery.in/testimonial">
+<meta property="og:image" content="https://www.ngplasticsurgery.in/image/transform-img.webp">
+<meta name="twitter:card" content="summary_large_image">
+
 <?php include('header.php'); ?>
 
 <section class="bredcram_wrapper">
     <div class="container">
         <div class="row">
             <div class="col-12">
-                <label class="bredcarm-title">Testimonial</label>
+                <h1 style="font-size:35px;"><label class="bredcarm-title">Testimonial</label></h1>
                 <ul>
                     <li class="active"><a href="/">Home</a></li>
                     <li>/</li>

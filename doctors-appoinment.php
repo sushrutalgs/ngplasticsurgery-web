@@ -1,5 +1,15 @@
 <?php include('header-top.php'); ?>
-<title>Doctor’s Appoinment - NG Plastic Surgery</title>
+<title>Book an Appointment with Dr. Neel Gupta | NG Plastic Surgery</title>
+<meta name="description" content="Book a consultation with Dr. Neel Gupta, plastic and cosmetic surgeon in Ahmedabad, for surgical and non-surgical treatments.">
+<link rel="canonical" href="https://www.ngplasticsurgery.in/doctors-appoinment">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NG Plastic Surgery">
+<meta property="og:title" content="Book an Appointment with Dr. Neel Gupta | NG Plastic Surgery">
+<meta property="og:description" content="Book a consultation with Dr. Neel Gupta, plastic and cosmetic surgeon in Ahmedabad, for surgical and non-surgical treatments.">
+<meta property="og:url" content="https://www.ngplasticsurgery.in/doctors-appoinment">
+<meta property="og:image" content="https://www.ngplasticsurgery.in/image/transform-img.webp">
+<meta name="twitter:card" content="summary_large_image">
+
 <?php include('header.php'); ?>
 
 <section class="banner_wrapper1">
