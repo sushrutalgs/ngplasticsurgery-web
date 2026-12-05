@@ -146,6 +146,28 @@
 <meta name="twitter:creator" content="@<?php echo Company_Name;?>" />
 <?php
 echo "\n".html_entity_decode(stripslashes($product_data['schema_content']))."\n";
+/* JARVIS 5 Dec 2026 (Wave 14.53.mF9pWEB.9): structured data Google can use.
+ * FAQPage from the FAQ rows this page already shows (only when the stored schema has none);
+ * a MedicalProcedure fallback when no schema is stored for this page. JSON_HEX_TAG keeps "</script>" out. */
+$__schema = html_entity_decode(stripslashes($product_data['schema_content']));
+$__url = 'https://www.ngplasticsurgery.in' . strtok($_SERVER['REQUEST_URI'], '?');
+if (trim($__schema) === '') {
+    echo '<script type="application/ld+json">' . json_encode([
+        '@context' => 'https://schema.org', '@type' => 'MedicalProcedure',
+        'name' => trim(stripslashes($product_data['product_name'])), 'url' => $__url,
+        'description' => trim(stripslashes($product_data['meta_description'])),
+        'provider' => ['@type' => 'MedicalClinic', '@id' => 'https://www.ngplasticsurgery.in/#medicalclinic', 'name' => 'NG Plastic Surgery'],
+    ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . "</script>\n";
+}
+if (!empty($product_technical_info_array) && stripos($__schema, 'FAQPage') === false) {
+    $__faq = [];
+    foreach ($product_technical_info_array as $__f) {
+        $__q = trim(strip_tags(html_entity_decode(stripslashes($__f['l_name']))));
+        $__a = trim(strip_tags(html_entity_decode(stripslashes($__f['l_description']))));
+        if ($__q !== '' && $__a !== '') $__faq[] = ['@type' => 'Question', 'name' => $__q, 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $__a]];
+    }
+    if ($__faq) echo '<script type="application/ld+json">' . json_encode(['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => $__faq], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . "</script>\n";
+}
 include('header.php'); ?>
 <section class="bredcram_wrapper" style="background-image: url('<?php echo $imgfileSource; ?>');">
     <div class="container">
