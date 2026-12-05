@@ -275,7 +275,7 @@
 
 <!-- ==== jquery === -->
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox/fancybox.umd.js"></script>
 
 <!-- === swiper js === -->
 <script src="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.js"></script>
@@ -284,7 +284,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
 
 <!-- ===  Custom js link === -->
- <script src="<?php echo Site_Url; ?>js/custom.js?v=20261205"></script>
+ <script src="<?php echo Site_Url; ?>js/custom.js?v=20261205b"></script>
  <script src="<?php echo Site_Url; ?>js/video.js"></script>
 
 

@@ -154,10 +154,7 @@ var swiper = new Swiper( ".gallery", {
 
 
 // gallery 
-// @fancyapps/ui (v5+) has no jQuery plugin: $(...).fancybox threw here on every page and stopped the rest of this file (tabs etc.).
-if ( window.Fancybox ) {
-    Fancybox.bind( "[data-fancybox='gallery']", { Carousel: { infinite: true } } );
-}
+// (fancybox 3 jQuery call removed: @fancyapps/ui has no jQuery plugin; the gallery is bound by Fancybox.bind in document.ready below)
 
 
 $( document ).ready( function () {
@@ -180,7 +177,7 @@ $( document ).ready( function () {
     } );
 
     // Initialize Fancybox
-    Fancybox.bind( "[data-fancybox='gallery']", {
+    if ( window.Fancybox ) Fancybox.bind( "[data-fancybox='gallery']", {
         Thumbs: false,
         Toolbar: {
             display: [ "close" ]
