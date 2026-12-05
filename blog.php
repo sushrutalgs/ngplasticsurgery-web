@@ -67,7 +67,7 @@
                             <h5 class="subtitle"> <?php echo $data['title']; ?></h5>
                         </a>
                         <!-- <p class="blog-text">A recent study reveals that around 50 percent of Indian...</p> -->
-                        <a href="<?php echo Site_Url."blog/" . $data['title_slug']; ?>">Read More <img src="image/icon/right-up.png" alt="icon"></a>
+                        <a href="<?php echo Site_Url."blog/" . $data['title_slug']; ?>">Read More <img loading="lazy" decoding="async" src="image/icon/right-up.png" alt="icon"></a>
                     </div>
                 </div>
             </div>
@@ -86,7 +86,7 @@
                 <div class="blog-card">
                     <a href="#">
                         <div class="blog-img">
-                            <img src="image/blog-img2.png" alt="blog img">
+                            <img loading="lazy" decoding="async" src="image/blog-img2.png" alt="blog img">
                         </div>
                     </a>
                     <div class="blog-content">
@@ -94,7 +94,7 @@
                             <h5 class="subtitle">Top FAQs About Gynecomastia Surgery Answered by an Ahmedabad Plastic</h5>
                         </a>
                         <p class="blog-text">If you feel embarrassed to discuss your male breast issues,...</p>
-                        <a href="#">Read More <img src="image/icon/right-up.png" alt="icon"></a>
+                        <a href="#">Read More <img loading="lazy" decoding="async" src="image/icon/right-up.png" alt="icon"></a>
                     </div>
                 </div>
             </div>
@@ -103,7 +103,7 @@
                 <div class="blog-card">
                     <a href="#">
                         <div class="blog-img">
-                            <img src="image/blog-img3.png" alt="blog img">
+                            <img loading="lazy" decoding="async" src="image/blog-img3.png" alt="blog img">
                         </div>
                     </a>
                     <div class="blog-content">
@@ -111,7 +111,7 @@
                             <h5 class="subtitle">Top 5 Clinics for Laser Hair Removal in Ahmedabad +</h5>
                         </a>
                         <p class="blog-text">Do you feel discomfort and struggle with hair on your...</p>
-                        <a href="#">Read More <img src="image/icon/right-up.png" alt="icon"></a>
+                        <a href="#">Read More <img loading="lazy" decoding="async" src="image/icon/right-up.png" alt="icon"></a>
                     </div>
                 </div>
             </div> -->

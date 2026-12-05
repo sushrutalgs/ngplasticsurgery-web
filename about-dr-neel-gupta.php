@@ -89,7 +89,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="about-gallery-img">
                     <a data-fancybox="gallery" data-caption="neel gupta img"  href="image/gallery/n-gallery1.jpg">
-                        <img src="image/gallery/n-gallery1.jpg" alt="">
+                        <img loading="lazy" decoding="async" src="image/gallery/n-gallery1.jpg" alt="">
                     </a>
                 </div>
             </div>
@@ -97,7 +97,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="about-gallery-img">
                     <a data-fancybox="gallery" data-caption="neel gupta img"  href="image/gallery/n-gallery2.jpg">
-                        <img src="image/gallery/n-gallery2.jpg" alt="gallery2">
+                        <img loading="lazy" decoding="async" src="image/gallery/n-gallery2.jpg" alt="gallery2">
                     </a>
                 </div>
             </div>
@@ -105,7 +105,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="about-gallery-img">
                     <a data-fancybox="gallery" data-caption="neel gupta img"  href="image/gallery/n-gallery3.jpg">
-                        <img src="image/gallery/n-gallery3.jpg" alt="gallery2">
+                        <img loading="lazy" decoding="async" src="image/gallery/n-gallery3.jpg" alt="gallery2">
                     </a>
                 </div>
             </div>
@@ -113,7 +113,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="about-gallery-img">
                     <a data-fancybox="gallery" data-caption="neel gupta img"  href="image/gallery/n-gallery4.png">
-                        <img src="image/gallery/n-gallery4.png" alt="gallery2">
+                        <img loading="lazy" decoding="async" src="image/gallery/n-gallery4.png" alt="gallery2">
                     </a>
                 </div>
             </div>
@@ -121,7 +121,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="about-gallery-img">
                     <a data-fancybox="gallery" data-caption="neel gupta img"  href="image/gallery/n-gallery5.jpg">
-                        <img src="image/gallery/n-gallery5.jpg" alt="gallery">
+                        <img loading="lazy" decoding="async" src="image/gallery/n-gallery5.jpg" alt="gallery">
                     </a>
                 </div>
             </div>
@@ -129,7 +129,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="about-gallery-img">
                     <a data-fancybox="gallery" data-caption="neel gupta img"  href="image/gallery/n-gallery6.png">
-                        <img src="image/gallery/n-gallery6.png" alt="gallery2">
+                        <img loading="lazy" decoding="async" src="image/gallery/n-gallery6.png" alt="gallery2">
                     </a>
                 </div>
             </div>
@@ -146,32 +146,32 @@
       <div class="swiper-wrapper">
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/apollo.png" alt="apollo">
+               <img loading="lazy" decoding="async" src="image/logo/apollo.png" alt="apollo">
             </div>
          </div>
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/iaaps.png" alt="iaaps">
+               <img loading="lazy" decoding="async" src="image/logo/iaaps.png" alt="iaaps">
             </div>
          </div>
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/sal.png" alt="sal">
+               <img loading="lazy" decoding="async" src="image/logo/sal.png" alt="sal">
             </div>
          </div>
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/steraling-hospitals.png" alt="steraling-hospitals">
+               <img loading="lazy" decoding="async" src="image/logo/steraling-hospitals.png" alt="steraling-hospitals">
             </div>
          </div>
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/surgeons-in-india.png" alt="surgeons-in-india">
+               <img loading="lazy" decoding="async" src="image/logo/surgeons-in-india.png" alt="surgeons-in-india">
             </div>
          </div>
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/vims.png" alt="vims">
+               <img loading="lazy" decoding="async" src="image/logo/vims.png" alt="vims">
             </div>
          </div>
 

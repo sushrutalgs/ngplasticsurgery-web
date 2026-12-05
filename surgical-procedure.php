@@ -43,7 +43,7 @@
             <!-- <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/surgical-img2.jpg" alt="">
+                        <img loading="lazy" decoding="async" src="image/surgical-img2.jpg" alt="">
                     </div>
                     <p class="title">Breast Treatment</p>
                     <p class="procedure-text text-justify">Breast treatments enhance the shape, size, and symmetry of your breasts, providing a more balanced and confident appearance.</p>
@@ -56,7 +56,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/surgical-img3.jpeg" alt="">
+                        <img loading="lazy" decoding="async" src="image/surgical-img3.jpeg" alt="">
                     </div>
                     <p class="title">Hair Treatment</p>
                     <p class="procedure-text text-justify">Hair treatments restore hair growth, improve hair density, and enhance overall scalp health for thicker, fuller hair.</p>
@@ -69,7 +69,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/surgical-img4.jpeg" alt="">
+                        <img loading="lazy" decoding="async" src="image/surgical-img4.jpeg" alt="">
                     </div>
                     <p class="title">Skin Treatment</p>
                     <p class="procedure-text text-justify">Skin treatments rejuvenate your complexion, improving texture, tone, and clarity for healthier, more radiant skin.</p>
@@ -82,7 +82,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/surgical-img5.jpeg" alt="">
+                        <img loading="lazy" decoding="async" src="image/surgical-img5.jpeg" alt="">
                     </div>
                     <p class="title">Facial Aesthetics</p>
                     <p class="procedure-text text-justify">Facial aesthetic treatments enhance facial features, smooth wrinkles, and restore youthful contours for a refreshed, balanced appearance.</p>
@@ -95,7 +95,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/surgical-img6.jpeg" alt="">
+                        <img loading="lazy" decoding="async" src="image/surgical-img6.jpeg" alt="">
                     </div>
                     <p class="title">Male Aesthetics</p>
                     <p class="procedure-text text-justify">Male aesthetic treatments enhance masculine features, sculpt the body, and improve facial and body contours for a stronger, more defined appearance.</p>
@@ -108,7 +108,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/surgical-img7.jpeg" alt="">
+                        <img loading="lazy" decoding="async" src="image/surgical-img7.jpeg" alt="">
                     </div>
                     <p class="title">Cosmetic Gynecology</p>
                     <p class="procedure-text text-justify">Cosmetic gynecology treatments enhance both the appearance and function of the vaginal area, improving comfort, confidence, and sexual wellness.</p>
@@ -121,7 +121,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/surgical-img8.jpeg" alt="">
+                        <img loading="lazy" decoding="async" src="image/surgical-img8.jpeg" alt="">
                     </div>
                     <p class="title">Reconstructive Surgery</p>
                     <p class="procedure-text text-justify">Reconstructive surgery restores form and function by repairing or reshaping areas affected by injury, surgery, or congenital conditions, helping improve both appearance and quality of life.</p>

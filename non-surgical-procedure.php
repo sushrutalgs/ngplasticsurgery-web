@@ -62,7 +62,7 @@
            <!--  <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/procedure-img2.png" alt="">
+                        <img loading="lazy" decoding="async" src="image/procedure-img2.png" alt="">
                     </div>
                     <p class="title">Botox</p>
                     <p class="procedure-text text-justify">Botox is a safe, FDA-approved, non-surgical solution to reduce wrinkles and fine lines. It relaxes facial muscles for smoother skin, offering a refreshed, youthful look tailored to enhance your natural beauty.</p>
@@ -75,7 +75,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/procedure-img3.png" alt="">
+                        <img loading="lazy" decoding="async" src="image/procedure-img3.png" alt="">
                     </div>
                     <p class="title">Dermal Filler</p>
                     <p class="procedure-text text-justify">Dermal fillers are non-surgical injectables that restore volume, smooth wrinkles, and enhance facial features using hyaluronic acid for a youthful, rejuvenated look.</p>
@@ -88,7 +88,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/procedure-img4.png" alt="">
+                        <img loading="lazy" decoding="async" src="image/procedure-img4.png" alt="">
                     </div>
                     <p class="title">Skin Booster</p>
                     <p class="procedure-text text-justify">Skin Booster Injections are lightweight hyaluronic acid treatments that deeply hydrate and enhance skin texture, elasticity, and radiance, offering a refreshed, youthful look without adding volume.</p>
@@ -101,7 +101,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/procedure-img5.png" alt="">
+                        <img loading="lazy" decoding="async" src="image/procedure-img5.png" alt="">
                     </div>
                     <p class="title">Laser Hair Removal</p>
                     <p class="procedure-text text-justify">Laser hair removal offers a safe, effective, and lasting solution to unwanted hair. Using advanced diode laser technology, we target hair follicles with precision, achieving smooth, hair-free skin with confidence.</p>
@@ -114,7 +114,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/procedure-img6.png" alt="">
+                        <img loading="lazy" decoding="async" src="image/procedure-img6.png" alt="">
                     </div>
                     <p class="title">Melasma / Pigmentation</p>
                     <p class="procedure-text text-justify">Melasma causes symmetrical dark patches, often due to hormones, sun exposure, or genetics. Hyperpigmentation, caused by excess melanin, can result from sun damage, acne scars, or skin conditions like eczema.</p>
@@ -127,7 +127,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/procedure-img7.png" alt="">
+                        <img loading="lazy" decoding="async" src="image/procedure-img7.png" alt="">
                     </div>
                     <p class="title">Hydrafacial</p>
                     <p class="procedure-text text-justify">HydraFacial cleanses, hydrates, and rejuvenates your skin, delivering instant glow and hydration in just 30–60 minutes. Perfect for all skin types!</p>
@@ -140,7 +140,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/procedure-img8.png" alt="">
+                        <img loading="lazy" decoding="async" src="image/procedure-img8.png" alt="">
                     </div>
                     <p class="title">Chemical Peel</p>
                     <p class="procedure-text text-justify">A chemical peel exfoliates damaged skin, promoting renewal for smoother, brighter, and youthful-looking skin.</p>
@@ -153,7 +153,7 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="procedure-box">
                     <div class="procedure-img">
-                        <img src="image/procedure-img9.png" alt="">
+                        <img loading="lazy" decoding="async" src="image/procedure-img9.png" alt="">
                     </div>
                     <p class="title">Thread-Lift</p>
                     <p class="procedure-text text-justify">A thread lift is a minimally invasive treatment that lifts and tightens sagging skin while stimulating collagen for instant and long-lasting rejuvenation.</p>

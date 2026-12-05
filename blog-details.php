@@ -137,7 +137,7 @@
 
                     <div class="main-blog">
                         <div class="blog-sit-pic">
-                            <img src="image/blog-img1.png" alt="blog img">
+                            <img loading="lazy" decoding="async" src="image/blog-img1.png" alt="blog img">
                         </div>
                         <div class="blog-main-text">
                             <p class="blog-text">How Many Grafts Do You Need? Understanding Hair Density for Transplants
@@ -148,7 +148,7 @@
 
                     <div class="main-blog">
                         <div class="blog-sit-pic">
-                            <img src="image/blog-img2.png" alt="blog img">
+                            <img loading="lazy" decoding="async" src="image/blog-img2.png" alt="blog img">
                         </div>
                         <div class="blog-main-text">
                             <p class="blog-text">Top FAQs About Gynecomastia Surgery Answered by an Ahmedabad Plastic Surgeon
@@ -159,7 +159,7 @@
 
                     <div class="main-blog">
                         <div class="blog-sit-pic">
-                            <img src="image/blog-img3.png" alt="blog img">
+                            <img loading="lazy" decoding="async" src="image/blog-img3.png" alt="blog img">
                         </div>
                         <div class="blog-main-text">
                             <p class="blog-text">Top 5 Clinics for Laser Hair Removal in Ahmedabad + Cost Comparison

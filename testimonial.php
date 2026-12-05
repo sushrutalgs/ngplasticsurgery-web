@@ -49,7 +49,7 @@
                         <p class="test-text text-justify">I had liposuction done by Dr. Neel Gupta, top Plastic Surgeon in Ahmedabad and the results are amazing! She truly understood my goals and gave me a perfectly sculpted, natural look. The whole process was smooth, from consultation to recovery. She is incredibly supportive, and I feel so much more confident in my body now. Highly recommended! </p>
                         <div class="main-test-pic d-flex gap-3">
                             <div class="testimonial-pic">
-                                <img src="image/icon/boy.svg" alt="icon">
+                                <img loading="lazy" decoding="async" src="image/icon/boy.svg" alt="icon">
                             </div>
                             <div class="testimonial-name">
                                 <p class="test-name mb-1">Karan kumar</p>
@@ -72,7 +72,7 @@
                         <p class="test-text text-justify">After a traumatic burn injury, I chose reconstructive surgery for burns with Dr. Neel Gupta, and the transformation has been nothing short of amazing. Her exceptional skill and compassionate care restored not just my appearance, but my confidence too. From the initial consultation to the final results, I felt supported every step of the way. Dr. Neel is truly the best when it comes to reconstructive surgery for burns, and I’m beyond grateful </p>
                         <div class="main-test-pic d-flex gap-3">
                             <div class="testimonial-pic">
-                                <img src="image/icon/girl.svg" alt="icon">
+                                <img loading="lazy" decoding="async" src="image/icon/girl.svg" alt="icon">
                             </div>
                             <div class="testimonial-name">
                                 <p class="test-name mb-1">Yashasvi Dave</p>
@@ -95,7 +95,7 @@
                         <p class="test-text text-justify">I’m so glad I chose to undergo gynecomastia surgery! The results are life-changing. My chest looks natural, and my confidence has skyrocketed. Dr. Neel Gupta and the team were incredibly professional, making the entire process smooth and comfortable. I couldn’t be happier with the outcome!</p>
                         <div class="main-test-pic d-flex gap-3">
                             <div class="testimonial-pic">
-                                <img src="image/icon/boy.svg" alt="icon">
+                                <img loading="lazy" decoding="async" src="image/icon/boy.svg" alt="icon">
                             </div>
                             <div class="testimonial-name">
                                 <p class="test-name mb-1">Aaradhy J</p>
@@ -118,7 +118,7 @@
                         <p class="test-text text-justify">I had a hair transplant with Dr. Neel Gupta, and it was a game-changer. Her professionalism and meticulous care led to fantastic results, revitalizing my hairline and boosting my confidence. I’m deeply thankful for the exceptional care provided by her.</p>
                         <div class="main-test-pic d-flex gap-3">
                             <div class="testimonial-pic">
-                                <img src="image/icon/boy.svg" alt="icon">
+                                <img loading="lazy" decoding="async" src="image/icon/boy.svg" alt="icon">
                             </div>
                             <div class="testimonial-name">
                                 <p class="test-name mb-1">Ansh Sharma</p>
@@ -141,7 +141,7 @@
                         <p class="test-text text-justify">I’m absolutely thrilled with the results of my chin implant! Dr. Neel Gupta did an amazing job, and my face looks so much more balanced and defined now. The whole process was easy, and she made me feel comfortable and informed at every step. My confidence has truly improved, and I couldn’t be happier. I highly recommend Dr. Neel for anyone thinking about a chin implant!</p>
                         <div class="main-test-pic d-flex gap-3">
                             <div class="testimonial-pic">
-                                <img src="image/icon/girl.svg" alt="icon">
+                                <img loading="lazy" decoding="async" src="image/icon/girl.svg" alt="icon">
                             </div>
                             <div class="testimonial-name">
                                 <p class="test-name mb-1">Anjali</p>

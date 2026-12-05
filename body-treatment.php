@@ -141,7 +141,7 @@ Mahavirnagar, Harikurpa Society, Motera",
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="main-explore-box text-center">
                     <div class="explore-img">
-                        <img src="image/icon/tummy-tuck.png" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/tummy-tuck.png" alt="icon">
                     </div>
                     <p class="explore-title">Tummy Tuck</p>
                 </div>
@@ -150,7 +150,7 @@ Mahavirnagar, Harikurpa Society, Motera",
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="main-explore-box text-center">
                     <div class="explore-img">
-                        <img src="image/icon/arm-lift.png" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/arm-lift.png" alt="icon">
                     </div>
                     <p class="explore-title">Arm Lift</p>
                 </div>
@@ -159,7 +159,7 @@ Mahavirnagar, Harikurpa Society, Motera",
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="main-explore-box text-center">
                     <div class="explore-img">
-                        <img src="image/icon/thigh-lift.png" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/thigh-lift.png" alt="icon">
                     </div>
                     <p class="explore-title">Thigh Lift</p>
                 </div>
@@ -168,7 +168,7 @@ Mahavirnagar, Harikurpa Society, Motera",
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="main-explore-box text-center">
                     <div class="explore-img">
-                        <img src="image/icon/buttock-lift.png" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/buttock-lift.png" alt="icon">
                     </div>
                     <p class="explore-title">Buttock Lift / Augmentation</p>
                 </div>
@@ -177,7 +177,7 @@ Mahavirnagar, Harikurpa Society, Motera",
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="main-explore-box text-center">
                     <div class="explore-img">
-                        <img src="image/icon/liposuction-surgery.png" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/liposuction-surgery.png" alt="icon">
                     </div>
                     <p class="explore-title">Liposuction Surgery</p>
                 </div>
@@ -186,7 +186,7 @@ Mahavirnagar, Harikurpa Society, Motera",
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="main-explore-box text-center">
                     <div class="explore-img">
-                        <img src="image/icon/fat-grafting.png" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/fat-grafting.png" alt="icon">
                     </div>
                     <p class="explore-title">Fat Grafting / Fat Transfer</p>
                 </div>
@@ -195,7 +195,7 @@ Mahavirnagar, Harikurpa Society, Motera",
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="main-explore-box text-center">
                     <div class="explore-img">
-                        <img src="image/icon/bariatric-surgery.png" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/bariatric-surgery.png" alt="icon">
                     </div>
                     <p class="explore-title">Post Bariatric/ Weight Loss Surgery</p>
                 </div>
@@ -223,7 +223,7 @@ Mahavirnagar, Harikurpa Society, Motera",
         <div class="row">
             <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
                 <div class="reasons-main-img">
-                    <img src="image/reasons-img.jpg" alt="reasons-img">
+                    <img loading="lazy" decoding="async" src="image/reasons-img.jpg" alt="reasons-img">
                 </div>
             </div>
             <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
@@ -231,7 +231,7 @@ Mahavirnagar, Harikurpa Society, Motera",
 
                 <div class="main-reasons-text d-flex gap-3">
                     <div class="reasons-main-icon">
-                        <img src="image/icon/positive-icon.svg" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/positive-icon.svg" alt="icon">
                     </div>
                     <div class="reasons-main-text">
                         <p class="reasons-title">100% Positive Feedback</p>
@@ -241,7 +241,7 @@ Mahavirnagar, Harikurpa Society, Motera",
 
                 <div class="main-reasons-text d-flex gap-3">
                     <div class="reasons-main-icon">
-                        <img src="image/icon/team-icon.svg" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/team-icon.svg" alt="icon">
                     </div>
                     <div class="reasons-main-text">
                         <p class="reasons-title">Team Approach</p>
@@ -251,7 +251,7 @@ Mahavirnagar, Harikurpa Society, Motera",
 
                 <div class="main-reasons-text d-flex gap-3">
                     <div class="reasons-main-icon">
-                        <img src="image/icon/technology-icon1.svg" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/technology-icon1.svg" alt="icon">
                     </div>
                     <div class="reasons-main-text">
                         <p class="reasons-title">3D Vectra Technology</p>
@@ -324,7 +324,7 @@ Mahavirnagar, Harikurpa Society, Motera",
          <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
             <div class="d-flex align-items-end">
                 <div class="main-services-form-img">
-                    <img src="image/services-form-img.jpeg" alt="image">
+                    <img loading="lazy" decoding="async" src="image/services-form-img.jpeg" alt="image">
                 </div>
             </div>
          </div>

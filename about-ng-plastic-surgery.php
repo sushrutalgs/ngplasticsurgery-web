@@ -274,32 +274,32 @@ if(!empty($_REQUEST['submit']))
       <div class="swiper-wrapper">
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/apollo.png" alt="apollo">
+               <img loading="lazy" decoding="async" src="image/logo/apollo.png" alt="apollo">
             </div>
          </div>
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/iaaps.png" alt="iaaps">
+               <img loading="lazy" decoding="async" src="image/logo/iaaps.png" alt="iaaps">
             </div>
          </div>
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/sal.png" alt="sal">
+               <img loading="lazy" decoding="async" src="image/logo/sal.png" alt="sal">
             </div>
          </div>
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/steraling-hospitals.png" alt="steraling-hospitals">
+               <img loading="lazy" decoding="async" src="image/logo/steraling-hospitals.png" alt="steraling-hospitals">
             </div>
          </div>
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/surgeons-in-india.png" alt="surgeons-in-india">
+               <img loading="lazy" decoding="async" src="image/logo/surgeons-in-india.png" alt="surgeons-in-india">
             </div>
          </div>
          <div class="swiper-slide">
             <div class="membership-logo">
-               <img src="image/logo/vims.png" alt="vims">
+               <img loading="lazy" decoding="async" src="image/logo/vims.png" alt="vims">
             </div>
          </div>
 
@@ -319,7 +319,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="Dr. Ajmera, Dr. Rekha Bhatia"  href="image/gallery/g-1.jpg">
-                  <img src="image/gallery/g-1.jpg" alt="dr. ajmera, dr. rekha bhatia">
+                  <img loading="lazy" decoding="async" src="image/gallery/g-1.jpg" alt="dr. ajmera, dr. rekha bhatia">
                   <p class="gallery-title">dr. ajmera, dr. rekha bhatia</p>
                </a>
             </div>
@@ -327,7 +327,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. alap bavishi and dr. ishan bhavsar" href="image/gallery/g-2.jpg">
-                  <img src="image/gallery/g-2.jpg" alt="dr. alap bavishi and dr. ishan bhavsar">
+                  <img loading="lazy" decoding="async" src="image/gallery/g-2.jpg" alt="dr. alap bavishi and dr. ishan bhavsar">
                   <p class="gallery-title">dr. alap bavishi and dr. ishan bhavsar</p>
                </a>
             </div>
@@ -335,7 +335,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. archana and dr. nayan shah" href="image/gallery/g-3.jpg">
-                  <img src="image/gallery/g-3.jpg" alt="dr. archana and dr. nayan shah">
+                  <img loading="lazy" decoding="async" src="image/gallery/g-3.jpg" alt="dr. archana and dr. nayan shah">
                   <p class="gallery-title">dr. archana and dr. nayan shah</p>
                </a>
             </div>
@@ -343,7 +343,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. ashay shah" href="image/gallery/g-4.jpg">
-                  <img src="image/gallery/g-4.jpg" alt="dr. ashay shah">
+                  <img loading="lazy" decoding="async" src="image/gallery/g-4.jpg" alt="dr. ashay shah">
                   <p class="gallery-title">dr. ashay shah</p>
                </a>
             </div>
@@ -351,7 +351,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. bharat patel, om imaging" href="image/gallery/g-5.jpg">
-               <img src="image/gallery/g-5.jpg" alt="dr. bharat patel, om imaging">
+               <img loading="lazy" decoding="async" src="image/gallery/g-5.jpg" alt="dr. bharat patel, om imaging">
                <p class="gallery-title">dr. bharat patel, om imaging</p>
                 </a>
             </div>
@@ -359,7 +359,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. BS shah, dr. bhavesh shah" href="image/gallery/g-6.jpg">
-               <img src="image/gallery/g-6.jpg" alt="dr. BS shah, dr. bhavesh shah">
+               <img loading="lazy" decoding="async" src="image/gallery/g-6.jpg" alt="dr. BS shah, dr. bhavesh shah">
                <p class="gallery-title">dr. BS shah, dr. bhavesh shah</p>
                </a>
             </div>
@@ -367,7 +367,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. chirag desia, apollo" href="image/gallery/g-7.jpg">
-               <img src="image/gallery/g-7.jpg" alt="dr. chirag desia, apollo">
+               <img loading="lazy" decoding="async" src="image/gallery/g-7.jpg" alt="dr. chirag desia, apollo">
                <p class="gallery-title">dr. chirag desia, apollo</p>
             </a>
             </div>
@@ -375,7 +375,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. himanshu vora" href="image/gallery/g-8.jpg">
-               <img src="image/gallery/g-8.jpg" alt="dr. himanshu vora">
+               <img loading="lazy" decoding="async" src="image/gallery/g-8.jpg" alt="dr. himanshu vora">
                <p class="gallery-title">dr. himanshu vora</p>
                </a>
             </div>
@@ -383,7 +383,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. karn maheshwari and dr. dhwani maheshwari" href="image/gallery/g-9.jpg">
-               <img src="image/gallery/g-9.jpg" alt="dr. karn maheshwari and dr. dhwani maheshwari">
+               <img loading="lazy" decoding="async" src="image/gallery/g-9.jpg" alt="dr. karn maheshwari and dr. dhwani maheshwari">
                <p class="gallery-title">dr. karn maheshwari and dr. dhwani maheshwari</p>
                </a>
             </div>
@@ -391,7 +391,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. kaustubh patel, dr. sanjay rajput, dr. rupande patel" href="image/gallery/g-10.jpg">
-               <img src="image/gallery/g-10.jpg" alt="dr. kaustubh patel, dr. sanjay rajput, dr. rupande patel">
+               <img loading="lazy" decoding="async" src="image/gallery/g-10.jpg" alt="dr. kaustubh patel, dr. sanjay rajput, dr. rupande patel">
                <p class="gallery-title">dr. kaustubh patel, dr. sanjay rajput, dr. rupande patel</p>
                </a>
             </div>
@@ -399,7 +399,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. kedarnath pandya" href="image/gallery/g-11.jpg">
-               <img src="image/gallery/g-11.jpg" alt="dr. kedarnath pandya">
+               <img loading="lazy" decoding="async" src="image/gallery/g-11.jpg" alt="dr. kedarnath pandya">
                <p class="gallery-title">dr. kedarnath pandya</p>
             </a>
             </div>
@@ -407,7 +407,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. kunal aterkar and dr. shruti khare aterkar" href="image/gallery/g-12.jpg">
-               <img src="image/gallery/g-12.jpg" alt="dr. kunal aterkar and dr. shruti khare aterkar">
+               <img loading="lazy" decoding="async" src="image/gallery/g-12.jpg" alt="dr. kunal aterkar and dr. shruti khare aterkar">
                <p class="gallery-title">dr. kunal aterkar and dr. shruti khare aterkar</p>
                </a>
             </div>
@@ -415,7 +415,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. kush shah and dr. niket" href="image/gallery/g-13.jpg">
-               <img src="image/gallery/g-13.jpg" alt="dr. kush shah and dr. niket shah">
+               <img loading="lazy" decoding="async" src="image/gallery/g-13.jpg" alt="dr. kush shah and dr. niket shah">
                <p class="gallery-title">dr. kush shah and dr. niket shah</p>
                </a>
             </div>
@@ -423,7 +423,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. lakshman khiria, apollo" href="image/gallery/g-14.jpg">
-               <img src="image/gallery/g-14.jpg" alt="dr. lakshman khiria, apollo">
+               <img loading="lazy" decoding="async" src="image/gallery/g-14.jpg" alt="dr. lakshman khiria, apollo">
                <p class="gallery-title">dr. lakshman khiria, apollo</p>
                </a>
             </div>
@@ -431,7 +431,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. piyush and dr. dipal shashtri" href="image/gallery/g-15.jpg">
-               <img src="image/gallery/g-15.jpg" alt="dr. piyush and dr. dipal shashtri">
+               <img loading="lazy" decoding="async" src="image/gallery/g-15.jpg" alt="dr. piyush and dr. dipal shashtri">
                <p class="gallery-title">dr. piyush and dr. dipal shashtri</p>
                </a>
             </div>
@@ -439,7 +439,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. rajendra toprani, hcg aastha" href="image/gallery/g-16.jpg">
-               <img src="image/gallery/g-16.jpg" alt="dr. rajendra toprani, hcg aastha">
+               <img loading="lazy" decoding="async" src="image/gallery/g-16.jpg" alt="dr. rajendra toprani, hcg aastha">
                <p class="gallery-title">dr. rajendra toprani, hcg aastha</p>
                </a>
             </div>
@@ -447,7 +447,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. rohit jain" href="image/gallery/g-17.jpg">
-               <img src="image/gallery/g-17.jpg" alt="dr. rohit jain">
+               <img loading="lazy" decoding="async" src="image/gallery/g-17.jpg" alt="dr. rohit jain">
                <p class="gallery-title">dr. rohit jain</p>
                </a>
 
@@ -456,7 +456,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. sanjay shah, apollo" href="image/gallery/g-18.jpg">
-               <img src="image/gallery/g-18.jpg" alt="dr. sanjay shah, apollo">
+               <img loading="lazy" decoding="async" src="image/gallery/g-18.jpg" alt="dr. sanjay shah, apollo">
                <p class="gallery-title">dr. sanjay shah, apollo</p>
                </a>
             </div>
@@ -464,7 +464,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. shakuntala shah and dr. viren shah" href="image/gallery/g-19.jpg">
-               <img src="image/gallery/g-19.jpg" alt="dr. shakuntala shah and dr. viren shah">
+               <img loading="lazy" decoding="async" src="image/gallery/g-19.jpg" alt="dr. shakuntala shah and dr. viren shah">
                <p class="gallery-title">dr. shakuntala shah and dr. viren shah</p>
                </a>
             </div>
@@ -472,7 +472,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. swati shah, apollo" href="image/gallery/g-20.jpg">
-               <img src="image/gallery/g-20.jpg" alt="dr. swati shah, apollo">
+               <img loading="lazy" decoding="async" src="image/gallery/g-20.jpg" alt="dr. swati shah, apollo">
                <p class="gallery-title">dr. swati shah, apollo</p>
                </a>
             </div>
@@ -480,7 +480,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. yash patel" href="image/gallery/g-21.jpg">
-               <img src="image/gallery/g-21.jpg" alt="dr. yash patel">
+               <img loading="lazy" decoding="async" src="image/gallery/g-21.jpg" alt="dr. yash patel">
                <p class="gallery-title">dr. yash patel</p>
                </a>
             </div>
@@ -488,7 +488,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="viral bhatt" href="image/gallery/g-22.jpg">
-               <img src="image/gallery/g-22.jpg" alt="viral bhatt">
+               <img loading="lazy" decoding="async" src="image/gallery/g-22.jpg" alt="viral bhatt">
                <p class="gallery-title">viral bhatt</p>
                </a>
             </div>
@@ -496,7 +496,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="dr. DG Vijay, hcg aastha, dr.jatin bhojani, zydus, dr. rajesh trivedi" href="image/gallery/g-23.jpg">
-               <img src="image/gallery/g-23.jpg" alt="dr. DG Vijay, hcg aastha, dr.jatin bhojani, zydus, dr. rajesh trivedi">
+               <img loading="lazy" decoding="async" src="image/gallery/g-23.jpg" alt="dr. DG Vijay, hcg aastha, dr.jatin bhojani, zydus, dr. rajesh trivedi">
                <p class="gallery-title">dr. DG Vijay, hcg aastha, dr.jatin bhojani, zydus, dr. rajesh trivedi</p>
                </a>
             </div>
@@ -504,7 +504,7 @@ if(!empty($_REQUEST['submit']))
          <div class="swiper-slide">
             <div class="gallery-img">
                <a data-fancybox="gallery" data-caption="morari bapu" href="image/gallery/g-24.png">
-               <img src="image/gallery/g-24.png" alt="morari bapu">
+               <img loading="lazy" decoding="async" src="image/gallery/g-24.png" alt="morari bapu">
                <p class="gallery-title">morari bapu</p>
                </a>
             </div>

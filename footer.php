@@ -106,32 +106,32 @@
                 <div class="social-main-icon d-flex ga-2">
                     <div class="social">
                         <a href="https://www.facebook.com/ngplasticsurgeryy/">
-                            <img src="<?php echo Site_Url; ?>image/icon/facebook.png" alt="facebook">
+                            <img loading="lazy" decoding="async" src="<?php echo Site_Url; ?>image/icon/facebook.png" alt="facebook">
                         </a>
                     </div>
                     <div class="social">
                         <a href="https://www.linkedin.com/company/ngplasticsurgery/">
-                            <img src="<?php echo Site_Url; ?>image/icon/linkedin.png" alt="linkedin">
+                            <img loading="lazy" decoding="async" src="<?php echo Site_Url; ?>image/icon/linkedin.png" alt="linkedin">
                         </a>
                     </div>
                     <div class="social">
                         <a href="https://www.instagram.com/ngplasticsurgery/">
-                            <img src="<?php echo Site_Url; ?>image/icon/instagram.png" alt="instagram">
+                            <img loading="lazy" decoding="async" src="<?php echo Site_Url; ?>image/icon/instagram.png" alt="instagram">
                         </a>
                     </div>
                     <div class="social">
                         <a href="https://x.com/ngplasticsurg">
-                            <img src="<?php echo Site_Url; ?>image/icon/twitter.png" alt="twitter">
+                            <img loading="lazy" decoding="async" src="<?php echo Site_Url; ?>image/icon/twitter.png" alt="twitter">
                         </a>
                     </div>
                     <div class="social">
                         <a href="https://in.pinterest.com/ngplasticsurgery/">
-                            <img src="<?php echo Site_Url; ?>image/icon/pinterest.png" alt="pinterest">
+                            <img loading="lazy" decoding="async" src="<?php echo Site_Url; ?>image/icon/pinterest.png" alt="pinterest">
                         </a>
                     </div>
                     <div class="social">
                         <a href="https://www.youtube.com/@ngplasticsurgery">
-                            <img src="<?php echo Site_Url; ?>image/icon/youtube.png" alt="youtube">
+                            <img loading="lazy" decoding="async" src="<?php echo Site_Url; ?>image/icon/youtube.png" alt="youtube">
                         </a>
                     </div>
                 </div>
@@ -275,10 +275,10 @@
 
 <!-- ==== jquery === -->
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui/dist/fancybox.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.15/dist/fancybox.umd.js"></script>
 
 <!-- === swiper js === -->
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11.2.10/swiper-bundle.min.js"></script>
 
 <!-- === Bootstrap js link  === -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>

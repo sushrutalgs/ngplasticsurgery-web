@@ -89,7 +89,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Hair Transplant" href="image/gallery/body-02.jpeg">
-                                <img src="image/gallery/body-02.jpeg" alt="Hair">
+                                <img loading="lazy" decoding="async" src="image/gallery/body-02.jpeg" alt="Hair">
                                 <p class="gallery-title">Hair Transplant</p>
                             </a>
                         </div>
@@ -97,7 +97,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Hair" href="image/gallery/ng-h1.jpeg">
-                                <img src="image/gallery/ng-h1.jpeg" alt="Hair">
+                                <img loading="lazy" decoding="async" src="image/gallery/ng-h1.jpeg" alt="Hair">
                                 <p class="gallery-title">Hair</p>
                             </a>
                         </div>
@@ -105,7 +105,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Hair" href="image/gallery/ng-h2.jpeg">
-                                <img src="image/gallery/ng-h2.jpeg" alt="Hair">
+                                <img loading="lazy" decoding="async" src="image/gallery/ng-h2.jpeg" alt="Hair">
                                 <p class="gallery-title">Hair</p>
                             </a>
                         </div>
@@ -114,7 +114,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="fat grafting" href="image/gallery/body1.png">
-                                <img src="image/gallery/body1.png" alt="fat grafting">
+                                <img loading="lazy" decoding="async" src="image/gallery/body1.png" alt="fat grafting">
                                 <p class="gallery-title">fat grafting</p>
                             </a>
                         </div>
@@ -123,7 +123,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Laser hair removal" href="image/gallery/body2.png">
-                                <img src="image/gallery/body2.png" alt="Laser hair removal">
+                                <img loading="lazy" decoding="async" src="image/gallery/body2.png" alt="Laser hair removal">
                                 <p class="gallery-title">Laser hair removal</p>
 
                             </a>
@@ -133,7 +133,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Arm liposuction" href="image/gallery/body3.png">
-                                <img src="image/gallery/body3.png" alt="Arm liposuction">
+                                <img loading="lazy" decoding="async" src="image/gallery/body3.png" alt="Arm liposuction">
                                 <p class="gallery-title">Arm liposuction</p>
                             </a>
                         </div>
@@ -142,7 +142,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Hair transplant" href="image/gallery/body4.png">
-                                <img src="image/gallery/body4.png" alt="Hair transplant">
+                                <img loading="lazy" decoding="async" src="image/gallery/body4.png" alt="Hair transplant">
                                 <p class="gallery-title">Hair transplant</p>
                             </a>
                         </div>
@@ -152,7 +152,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="PRP TREATMENT" href="image/hair-los.jpeg">
-                                <img src="image/hair-los.jpeg" alt="">
+                                <img loading="lazy" decoding="async" src="image/hair-los.jpeg" alt="">
                                 <p class="gallery-title">PRP TREATMENT</p>
                             </a>
                         </div>
@@ -161,7 +161,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Hair Transplant" href="image/hair-tranplnts.jpeg">
-                                <img src="image/hair-tranplnts.jpeg" alt="">
+                                <img loading="lazy" decoding="async" src="image/hair-tranplnts.jpeg" alt="">
                                 <p class="gallery-title">Hair Transplant</p>
                             </a>
                         </div>
@@ -178,7 +178,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Hair" href="image/gallery/ng-bo1.jpeg">
-                                <img src="image/gallery/ng-bo1.jpeg" alt="Hair">
+                                <img loading="lazy" decoding="async" src="image/gallery/ng-bo1.jpeg" alt="Hair">
                                 <p class="gallery-title">Keloid</p>
                             </a>
                         </div>
@@ -187,7 +187,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Hair" href="image/gallery/ng-bo2.jpeg">
-                                <img src="image/gallery/ng-bo2.jpeg" alt="Hair">
+                                <img loading="lazy" decoding="async" src="image/gallery/ng-bo2.jpeg" alt="Hair">
                                 <p class="gallery-title">Keloid</p>
                             </a>
                         </div>
@@ -196,7 +196,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Keloid" href="image/gallery/ng-b1.jpeg">
-                                <img src="image/gallery/ng-b1.jpeg" alt="Keloid">
+                                <img loading="lazy" decoding="async" src="image/gallery/ng-b1.jpeg" alt="Keloid">
                                 <p class="gallery-title">Ear Keloid</p>
                             </a>
                         </div>
@@ -205,7 +205,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Laser excision of lesion" href="image/gallery/face1.png">
-                                <img src="image/gallery/face1.png" alt="Laser excision of lesion">
+                                <img loading="lazy" decoding="async" src="image/gallery/face1.png" alt="Laser excision of lesion">
                                 <p class="gallery-title">Laser excision of lesion</p>
                             </a>
                         </div>
@@ -214,7 +214,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Acne scar treatment" href="image/gallery/face2.png">
-                                <img src="image/gallery/face2.png" alt="Acne scar treatment">
+                                <img loading="lazy" decoding="async" src="image/gallery/face2.png" alt="Acne scar treatment">
                                 <p class="gallery-title">Acne scar treatment</p>
                             </a>
                         </div>
@@ -223,7 +223,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Acne treatment" href="image/gallery/face3.png">
-                                <img src="image/gallery/face3.png" alt="Acne treatment">
+                                <img loading="lazy" decoding="async" src="image/gallery/face3.png" alt="Acne treatment">
                                 <p class="gallery-title">Acne treatment</p>
                             </a>
                         </div>
@@ -232,7 +232,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Xanthelasma" href="image/gallery/face4.jpeg">
-                                <img src="image/gallery/face4.jpeg" alt="Xanthelasma">
+                                <img loading="lazy" decoding="async" src="image/gallery/face4.jpeg" alt="Xanthelasma">
                                 <p class="gallery-title">Xanthelasma</p>
                             </a>
                         </div>
@@ -241,7 +241,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Rhinoplasty" href="image/gallery/face5.jpg">
-                                <img src="image/gallery/face5.jpg" alt="Rhinoplasty">
+                                <img loading="lazy" decoding="async" src="image/gallery/face5.jpg" alt="Rhinoplasty">
                                 <p class="gallery-title">Rhinoplasty</p>
                             </a>
                         </div>
@@ -250,7 +250,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Rhinoplasty" href="image/gallery/face6.jpg">
-                                <img src="image/gallery/face6.jpg" alt="Rhinoplasty">
+                                <img loading="lazy" decoding="async" src="image/gallery/face6.jpg" alt="Rhinoplasty">
                                 <p class="gallery-title">Rhinoplasty</p>
                             </a>
                         </div>
@@ -259,7 +259,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Rhinoplasty" href="image/gallery/face7.jpg">
-                                <img src="image/gallery/face7.jpg" alt="Rhinoplasty">
+                                <img loading="lazy" decoding="async" src="image/gallery/face7.jpg" alt="Rhinoplasty">
                                 <p class="gallery-title">Rhinoplasty</p>
                             </a>
                         </div>
@@ -268,7 +268,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Xanthelasma excision" href="image/gallery/face8.png">
-                                <img src="image/gallery/face8.png" alt="Xanthelasma excision">
+                                <img loading="lazy" decoding="async" src="image/gallery/face8.png" alt="Xanthelasma excision">
                                 <p class="gallery-title">Xanthelasma excision</p>
                             </a>
                         </div>
@@ -277,7 +277,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Fat grafting" href="image/gallery/face9.jpg">
-                                <img src="image/gallery/face9.jpg" alt="Fat grafting">
+                                <img loading="lazy" decoding="async" src="image/gallery/face9.jpg" alt="Fat grafting">
                                 <p class="gallery-title">Fat grafting</p>
                             </a>
                         </div>
@@ -286,7 +286,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Dermoid cyst excision" href="image/acne-trtment.jpeg">
-                                <img src="image/acne-trtment.jpeg" alt="">
+                                <img loading="lazy" decoding="async" src="image/acne-trtment.jpeg" alt="">
                                 <p class="gallery-title">Dermoid cyst excision </p>
                             </a>
                         </div>
@@ -294,7 +294,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Keloid excision" href="image/gallery/ngplastic-5.JPG">
-                                <img src="image/gallery/ngplastic-5.JPG" alt="">
+                                <img loading="lazy" decoding="async" src="image/gallery/ngplastic-5.JPG" alt="">
                                 <p class="gallery-title">Keloid excision</p>
                             </a>
                         </div>
@@ -308,7 +308,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption=" Breast augmentation" href="image/gallery/ng-g1.jpeg">
-                                <img src="image/gallery/ng-g1.jpeg" alt="Breast augmentation">
+                                <img loading="lazy" decoding="async" src="image/gallery/ng-g1.jpeg" alt="Breast augmentation">
                                 <p class="gallery-title">Gynecomastia</p>
                             </a>
                         </div>
@@ -317,7 +317,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption=" Breast augmentation" href="image/gallery/ng-g01.jpeg">
-                                <img src="image/gallery/ng-g01.jpeg" alt="Breast augmentation">
+                                <img loading="lazy" decoding="async" src="image/gallery/ng-g01.jpeg" alt="Breast augmentation">
                                 <p class="gallery-title">Breast augmentation</p>
                             </a>
                         </div>
@@ -326,7 +326,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption=" Breast augmentation" href="image/gallery/ng-g02.jpeg">
-                                <img src="image/gallery/ng-g02.jpeg" alt="Breast augmentation">
+                                <img loading="lazy" decoding="async" src="image/gallery/ng-g02.jpeg" alt="Breast augmentation">
                                 <p class="gallery-title">Breast Implant</p>
                             </a>
                         </div>
@@ -335,7 +335,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption=" Breast augmentation" href="image/gallery/breast1.png">
-                                <img src="image/gallery/breast1.png" alt="Breast augmentation">
+                                <img loading="lazy" decoding="async" src="image/gallery/breast1.png" alt="Breast augmentation">
                                 <p class="gallery-title">Breast augmentation</p>
                             </a>
                         </div>
@@ -344,7 +344,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption=" Breast" href="image/gallery/breast2.jpg">
-                                <img src="image/gallery/breast2.jpg" alt="Breast">
+                                <img loading="lazy" decoding="async" src="image/gallery/breast2.jpg" alt="Breast">
                                 <p class="gallery-title">Breast</p>
                             </a>
                         </div>
@@ -353,7 +353,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption=" Brest Reconstruction" href="image/gallery/breast3.png">
-                                <img src="image/gallery/breast3.png" alt=" Brest Reconstruction">
+                                <img loading="lazy" decoding="async" src="image/gallery/breast3.png" alt=" Brest Reconstruction">
                                 <p class="gallery-title"> Brest Reconstruction</p>
                             </a>
                         </div>
@@ -362,7 +362,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Breast reconstruction" href="image/gallery/breast4.png">
-                                <img src="image/gallery/breast4.png" alt="Breast reconstruction">
+                                <img loading="lazy" decoding="async" src="image/gallery/breast4.png" alt="Breast reconstruction">
                                 <p class="gallery-title">Breast reconstruction</p>
                             </a>
                         </div>
@@ -371,7 +371,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="breast construction" href="image/gallery/breast5.png">
-                                <img src="image/gallery/breast5.png" alt="breast construction">
+                                <img loading="lazy" decoding="async" src="image/gallery/breast5.png" alt="breast construction">
                                 <p class="gallery-title">breast construction</p>
                             </a>
                         </div>
@@ -380,7 +380,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="reconstruction" href="image/gallery/breast6.png">
-                                <img src="image/gallery/breast6.png" alt="reconstruction">
+                                <img loading="lazy" decoding="async" src="image/gallery/breast6.png" alt="reconstruction">
                                 <p class="gallery-title">reconstruction</p>
                             </a>
                         </div>
@@ -389,7 +389,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Breast" href="image/gallery/breast7.png">
-                                <img src="image/gallery/breast7.png" alt="Breast">
+                                <img loading="lazy" decoding="async" src="image/gallery/breast7.png" alt="Breast">
                                 <p class="gallery-title">Breast</p>
                             </a>
                         </div>
@@ -398,7 +398,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Breast" href="image/gallery/breast8.jpg">
-                                <img src="image/gallery/breast8.jpg" alt="Breast">
+                                <img loading="lazy" decoding="async" src="image/gallery/breast8.jpg" alt="Breast">
                                 <p class="gallery-title">Breast</p>
                             </a>
                         </div>
@@ -407,7 +407,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Breast" href="image/gallery/breast9.png">
-                                <img src="image/gallery/breast9.png" alt="Breast">
+                                <img loading="lazy" decoding="async" src="image/gallery/breast9.png" alt="Breast">
                                 <p class="gallery-title">Breast</p>
                             </a>
                         </div>
@@ -416,7 +416,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Breast" href="image/gallery/breast10.jpg">
-                                <img src="image/gallery/breast10.jpg" alt="Breast">
+                                <img loading="lazy" decoding="async" src="image/gallery/breast10.jpg" alt="Breast">
                                 <p class="gallery-title">Breast</p>
                             </a>
                         </div>
@@ -424,7 +424,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Gynecomastia surgery" href="image/breast-redu.jpeg">
-                                <img src="image/breast-redu.jpeg" alt="">
+                                <img loading="lazy" decoding="async" src="image/breast-redu.jpeg" alt="">
                                 <p class="gallery-title">Gynecomastia surgery</p>
                             </a>
                         </div>
@@ -432,7 +432,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Nipple inversion correction" href="image/breast-recunt.jpeg">
-                                <img src="image/breast-recunt.jpeg" alt="">
+                                <img loading="lazy" decoding="async" src="image/breast-recunt.jpeg" alt="">
                                 <p class="gallery-title">Nipple inversion correction</p>
                             </a>
                         </div>
@@ -445,7 +445,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption=" Trauma" href="image/gallery/trauma-01.jpeg">
-                                <img src="image/gallery/trauma-01.jpeg" alt="Trauma">
+                                <img loading="lazy" decoding="async" src="image/gallery/trauma-01.jpeg" alt="Trauma">
                                 <p class="gallery-title">Trauma</p>
                             </a>
                         </div>
@@ -453,7 +453,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Hand trauma" href="image/gallery/trauma1.jpeg">
-                                <img src="image/gallery/trauma1.jpeg" alt="Hand trauma">
+                                <img loading="lazy" decoding="async" src="image/gallery/trauma1.jpeg" alt="Hand trauma">
                                 <p class="gallery-title">Hand trauma</p>
                             </a>
                         </div>
@@ -467,7 +467,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Diabetic foot" href="image/gallery/reconstruction1.png">
-                                <img src="image/gallery/reconstruction1.png" alt="Diabetic foot">
+                                <img loading="lazy" decoding="async" src="image/gallery/reconstruction1.png" alt="Diabetic foot">
                                 <p class="gallery-title">Diabetic foot</p>
                             </a>
                         </div>
@@ -476,7 +476,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Diabetic foot" href="image/gallery/reconstruction2.png">
-                                <img src="image/gallery/reconstruction2.png" alt="Diabetic foot">
+                                <img loading="lazy" decoding="async" src="image/gallery/reconstruction2.png" alt="Diabetic foot">
                                 <p class="gallery-title">Diabetic foot</p>
                             </a>
                         </div>
@@ -485,7 +485,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Finger Reconstruction" href="image/gallery/reconstruction3.png">
-                                <img src="image/gallery/reconstruction3.png" alt="Finger Reconstruction">
+                                <img loading="lazy" decoding="async" src="image/gallery/reconstruction3.png" alt="Finger Reconstruction">
                                 <p class="gallery-title">Finger Reconstruction</p>
                             </a>
                         </div>
@@ -494,7 +494,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Keloid excision" href="image/gallery/reconstruction4.png">
-                                <img src="image/gallery/reconstruction4.png" alt="Keloid excision">
+                                <img loading="lazy" decoding="async" src="image/gallery/reconstruction4.png" alt="Keloid excision">
                                 <p class="gallery-title">Keloid excision</p>
                             </a>
                         </div>
@@ -503,7 +503,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Pilonidal sinus surgery" href="image/gallery/reconstruction5.png">
-                                <img src="image/gallery/reconstruction5.png" alt="Pilonidal sinus surgery">
+                                <img loading="lazy" decoding="async" src="image/gallery/reconstruction5.png" alt="Pilonidal sinus surgery">
                                 <p class="gallery-title">Pilonidal sinus surgery</p>
                             </a>
                         </div>
@@ -512,7 +512,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Degloving injury" href="image/gallery/reconstruction6.jpg">
-                                <img src="image/gallery/reconstruction6.jpg" alt="Degloving injury">
+                                <img loading="lazy" decoding="async" src="image/gallery/reconstruction6.jpg" alt="Degloving injury">
                                 <p class="gallery-title">Degloving injury</p>
                             </a>
                         </div>
@@ -521,7 +521,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Burns" href="image/gallery/reconstruction7.png">
-                                <img src="image/gallery/reconstruction7.png" alt="Burns">
+                                <img loading="lazy" decoding="async" src="image/gallery/reconstruction7.png" alt="Burns">
                                 <p class="gallery-title">Burns</p>
                             </a>
                         </div>
@@ -530,7 +530,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Diabetic foot" href="image/gallery/reconstruction8.jpg">
-                                <img src="image/gallery/reconstruction8.jpg" alt="Diabetic foot">
+                                <img loading="lazy" decoding="async" src="image/gallery/reconstruction8.jpg" alt="Diabetic foot">
                                 <p class="gallery-title">Diabetic foot</p>
                             </a>
                         </div>
@@ -546,7 +546,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic1.png">
-                                <img src="image/gallery/clinic1.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic1.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -554,7 +554,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic2.png">
-                                <img src="image/gallery/clinic2.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic2.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -562,7 +562,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic3.png">
-                                <img src="image/gallery/clinic3.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic3.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -570,7 +570,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic4.png">
-                                <img src="image/gallery/clinic4.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic4.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -578,7 +578,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic5.png">
-                                <img src="image/gallery/clinic5.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic5.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -586,7 +586,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic6.png">
-                                <img src="image/gallery/clinic6.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic6.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -594,7 +594,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic7.png">
-                                <img src="image/gallery/clinic7.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic7.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -602,7 +602,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic8.png">
-                                <img src="image/gallery/clinic8.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic8.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -610,7 +610,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic9.png">
-                                <img src="image/gallery/clinic9.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic9.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -618,7 +618,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic10.png">
-                                <img src="image/gallery/clinic10.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic10.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -626,7 +626,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic11.png">
-                                <img src="image/gallery/clinic11.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic11.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -634,7 +634,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic12.png">
-                                <img src="image/gallery/clinic12.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic12.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -642,7 +642,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic13.png">
-                                <img src="image/gallery/clinic13.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic13.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>
@@ -650,7 +650,7 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                         <div class="about-gallery-img gallery-img">
                             <a data-fancybox="gallery" data-caption="Clinic image" href="image/gallery/clinic14.png">
-                                <img src="image/gallery/clinic14.png" alt="Clinic image">
+                                <img loading="lazy" decoding="async" src="image/gallery/clinic14.png" alt="Clinic image">
                             </a>
                         </div>
                     </div>

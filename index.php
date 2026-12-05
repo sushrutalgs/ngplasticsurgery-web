@@ -92,16 +92,6 @@
 }
 </script>
 
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-HX1668TR6F"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-HX1668TR6F')
-</script>
-
 <?php include('header.php'); ?>
 
 <section class="banner_wrapper">
@@ -137,7 +127,7 @@
                   </div>
                   <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-center mt-4">
                      <div class="main-banner-img ">
-                        <img src="image/liposuction-main-img.png" alt="banner img">
+                        <img loading="lazy" decoding="async" src="image/liposuction-main-img.png" alt="banner img">
                      </div>
                   </div>
                </div>
@@ -155,7 +145,7 @@
                   </div>
                   <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-center mt-4">
                      <div class="main-banner-img ">
-                        <img src="image/mommy-main-img.png" alt="banner img">
+                        <img loading="lazy" decoding="async" src="image/mommy-main-img.png" alt="banner img">
                      </div>
                   </div>
                </div>
@@ -173,7 +163,7 @@
                   </div>
                   <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-center mt-4">
                      <div class="main-banner-img ">
-                        <img src="image/breast-main-img.png" alt="banner img">
+                        <img loading="lazy" decoding="async" src="image/breast-main-img.png" alt="banner img">
                      </div>
                   </div>
                </div>
@@ -191,7 +181,7 @@
                   </div>
                   <div class="col-lg-6 col-md-12 col-sm-12 d-flex justify-content-center mt-4">
                      <div class="main-banner-img ">
-                        <img src="image/hair-img1.png" alt="banner img">
+                        <img loading="lazy" decoding="async" src="image/hair-img1.png" alt="banner img">
                      </div>
                   </div>
                </div>
@@ -207,7 +197,7 @@
       <div class="row">
          <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
             <div class="about-img">
-               <img src="image/background/book-bg.jpg" alt="about img ">
+               <img loading="lazy" decoding="async" src="image/background/book-bg.jpg" alt="about img ">
             </div>
          </div>
          <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
@@ -221,7 +211,7 @@
          <div class="treatment-box">
             <a href="https://www.ngplasticsurgery.in/category/cosmetic-gynecology">
                <div class="treatment-content">
-                  <img src="image/cosmetic-gynecology.jpeg" alt="Cosmetic Gynecology">
+                  <img loading="lazy" decoding="async" src="image/cosmetic-gynecology.jpeg" alt="Cosmetic Gynecology">
                   <h4>Cosmetic Gynecology</h4>
                </div>
             </a>
@@ -229,7 +219,7 @@
          <div class="treatment-box">
             <a href="#">
                <div class="treatment-content">
-                  <img src="image/mommy-makeover.png" alt="Cosmetic Gynecology">
+                  <img loading="lazy" decoding="async" src="image/mommy-makeover.png" alt="Cosmetic Gynecology">
                   <h4>Mommy Makeover</h4>
                </div>
             </a>
@@ -237,7 +227,7 @@
          <div class="treatment-box">
             <a href="https://www.ngplasticsurgery.in/category/breast-treatment">
                <div class="treatment-content">
-                  <img src="image/breast-treatment.png" alt="Breast Treatment">
+                  <img loading="lazy" decoding="async" src="image/breast-treatment.png" alt="Breast Treatment">
                   <h4>Breast Treatment</h4>
                </div>
             </a>
@@ -245,7 +235,7 @@
          <div class="treatment-box">
             <a href="https://www.ngplasticsurgery.in/category/hair-treatment">
                <div class="treatment-content">
-                  <img src="image/hair-transplant.png" alt="Hair Treatment">
+                  <img loading="lazy" decoding="async" src="image/hair-transplant.png" alt="Hair Treatment">
                   <h4>Hair Transplant</h4>
                </div>
             </a>
@@ -253,7 +243,7 @@
          <div class="treatment-box">
             <a href="https://www.ngplasticsurgery.in/product/liposuction-surgery">
                <div class="treatment-content">
-                  <img src="image/liposuction.jpg" alt="Liposuction Surgery">
+                  <img loading="lazy" decoding="async" src="image/liposuction.jpg" alt="Liposuction Surgery">
                   <h4>Liposuction</h4>
                </div>
             </a>
@@ -267,13 +257,13 @@
       <div class="row">
          <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
             <div class="about2-img">
-               <img src="image/neel-gupta.webp" alt="Dr. neel gupta img">
+               <img loading="lazy" decoding="async" src="image/neel-gupta.webp" alt="Dr. neel gupta img">
             </div>
             <div class="row justify-content-center">
                <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                   <div class="main-neel-box">
                      <div class="neel-box">
-                        <img src="image/icon/technology-icon.svg" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/technology-icon.svg" alt="icon">
                      </div>
                      <p class="about-subtext text-center">State-of-art Technology</p>
                   </div>
@@ -281,7 +271,7 @@
                <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                   <div class="main-neel-box">
                      <div class="neel-box">
-                        <img src="image/icon/specialists.svg" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/specialists.svg" alt="icon">
                      </div>
                      <p class="about-subtext text-center">Highly Qualified Specialists</p>
                   </div>
@@ -289,7 +279,7 @@
                <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                   <div class="main-neel-box">
                      <div class="neel-box">
-                        <img src="image/icon/professional.svg" alt="icon">
+                        <img loading="lazy" decoding="async" src="image/icon/professional.svg" alt="icon">
                      </div>
                      <p class="about-subtext text-center">Professional Approach</p>
                   </div>
@@ -344,12 +334,12 @@
 
                     <div class="col-md-6 col-sm-12 mt-4">
                         <div class="main-transfrom-main-img position-relative shape-top-middle">
-                            <img src="image/transform-img.webp" alt="transfrom img">
+                            <img loading="lazy" decoding="async" src="image/transform-img.webp" alt="transfrom img">
                         </div>
                     </div>
                     <div class="col-md-6 col-sm-12 mt-4">
                         <div class="main-transfrom-main-img position-relative shape-bottom-right">
-                            <img src="image/transform-img2.webp" alt="transfrom img">
+                            <img loading="lazy" decoding="async" src="image/transform-img2.webp" alt="transfrom img">
                         </div>
                     </div>
                 </div>
@@ -371,7 +361,7 @@
          <div class="col-lg-2 col-md-4 col-sm-6 mt-4">
             <div class="main-neel-box">
                <div class="neel-box">
-                  <img src="image/icon/safe.svg" alt="icon">
+                  <img loading="lazy" decoding="async" src="image/icon/safe.svg" alt="icon">
                </div>
                <p class="about-subtext text-center">Safe</p>
             </div>
@@ -379,7 +369,7 @@
          <div class="col-lg-2 col-md-4 col-sm-6 mt-4">
             <div class="main-neel-box">
                <div class="neel-box">
-                  <img src="image/icon/professional-1.svg" alt="icon">
+                  <img loading="lazy" decoding="async" src="image/icon/professional-1.svg" alt="icon">
                </div>
                <p class="about-subtext text-center">Professional</p>
             </div>
@@ -387,7 +377,7 @@
          <div class="col-lg-2 col-md-4 col-sm-6 mt-4">
             <div class="main-neel-box">
                <div class="neel-box">
-                  <img src="image/icon/private.svg" alt="icon">
+                  <img loading="lazy" decoding="async" src="image/icon/private.svg" alt="icon">
                </div>
                <p class="about-subtext text-center">Private</p>
             </div>
@@ -396,7 +386,7 @@
          <div class="col-lg-2 col-md-4 col-sm-6 mt-4">
             <div class="main-neel-box">
                <div class="neel-box">
-                  <img src="image/icon/technology.svg" alt="icon">
+                  <img loading="lazy" decoding="async" src="image/icon/technology.svg" alt="icon">
                </div>
                <p class="about-subtext text-center">Latest Technology</p>
             </div>
@@ -405,7 +395,7 @@
          <div class="col-lg-2 col-md-4 col-sm-6 mt-4">
             <div class="main-neel-box">
                <div class="neel-box">
-                  <img src="image/icon/state.svg" alt="icon">
+                  <img loading="lazy" decoding="async" src="image/icon/state.svg" alt="icon">
                </div>
                <p class="about-subtext text-center">State of the Art Equipment</p>
             </div>
@@ -414,7 +404,7 @@
          <div class="col-lg-2 col-md-4 col-sm-6 mt-4">
             <div class="main-neel-box">
                <div class="neel-box">
-                  <img src="image/icon/best.svg" alt="icon">
+                  <img loading="lazy" decoding="async" src="image/icon/best.svg" alt="icon">
                </div>
                <p class="about-subtext text-center">Best Qualified Professional</p>
             </div>
@@ -433,7 +423,7 @@
             <div class="text-center mt-4">
                <p class="subtitle">Testimonials</p>
                <p class="title">What Clients Say</p>
-               <img src="image/icon/testi-icon.png" alt="">
+               <img loading="lazy" decoding="async" src="image/icon/testi-icon.png" alt="">
             </div>
             <div class="swiper mySwiper1">
                <div class="swiper-wrapper">
@@ -496,7 +486,7 @@
          </div>
          <div class="col-lg-5 col-md-12 col-sm-12 mt-4">
             <div class="testimonial-main-img mt-md-5 mt-0">
-               <img src="image/testimonial-img.png" alt="testimonial img">
+               <img loading="lazy" decoding="async" src="image/testimonial-img.png" alt="testimonial img">
             </div>
          </div>
       </div>
@@ -527,7 +517,7 @@
                 <div class="blog-card">
                   <a href="<?php echo Site_Url."blog/" . $data['title_slug']; ?>">
                     <div class="blog-img">
-                        <img src="<?php echo $imgfileSource; ?>" alt="blog img">
+                        <img loading="lazy" decoding="async" src="<?php echo $imgfileSource; ?>" alt="blog img">
                     </div>
                   </a>
                     <div class="blog-content">
@@ -535,7 +525,7 @@
                         <h5 class="subtitle"><?php echo $data['title']; ?></h5>
                      </a>
                         <!-- <p class="blog-text">A recent study reveals that around 50 percent of Indian...</p> -->
-                        <a href="<?php echo Site_Url."blog/" . $data['title_slug']; ?>">Read More <img src="image/icon/right-up.png" alt="icon"></a>
+                        <a href="<?php echo Site_Url."blog/" . $data['title_slug']; ?>">Read More <img loading="lazy" decoding="async" src="image/icon/right-up.png" alt="icon"></a>
                     </div>
                 </div>
             </div>
@@ -548,12 +538,12 @@
             <!-- <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="blog-card">
                     <div class="blog-img">
-                        <img src="image/blog-img2.png" alt="blog img">
+                        <img loading="lazy" decoding="async" src="image/blog-img2.png" alt="blog img">
                     </div>
                     <div class="blog-content">
                         <h5 class="subtitle">Top FAQs About Gynecomastia Surgery Answered by an Ahmedabad Plastic</h5>
                         <p class="blog-text">If you feel embarrassed to discuss your male breast issues,...</p>
-                        <a href="#">Read More <img src="image/icon/right-up.png" alt="icon"></a>
+                        <a href="#">Read More <img loading="lazy" decoding="async" src="image/icon/right-up.png" alt="icon"></a>
                     </div>
                 </div>
             </div>
@@ -561,12 +551,12 @@
             <div class="col-lg-4 col-md-6 col-sm-12 mt-4">
                 <div class="blog-card">
                     <div class="blog-img">
-                        <img src="image/blog-img3.png" alt="blog img">
+                        <img loading="lazy" decoding="async" src="image/blog-img3.png" alt="blog img">
                     </div>
                     <div class="blog-content">
                         <h5 class="subtitle">Top 5 Clinics for Laser Hair Removal in Ahmedabad +</h5>
                         <p class="blog-text">Do you feel discomfort and struggle with hair on your...</p>
-                        <a href="#">Read More <img src="image/icon/right-up.png" alt="icon"></a>
+                        <a href="#">Read More <img loading="lazy" decoding="async" src="image/icon/right-up.png" alt="icon"></a>
                     </div>
                 </div>
             </div> -->

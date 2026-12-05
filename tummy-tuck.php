@@ -61,14 +61,14 @@
             </div>
             <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
                 <div class="services-main-img">
-                    <img src="image/service-img2.png" alt="image">
+                    <img loading="lazy" decoding="async" src="image/service-img2.png" alt="image">
                 </div>
             </div>
 
 
             <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
                 <div class="services-main-img">
-                    <img src="image/service-img3.png" alt="image">
+                    <img loading="lazy" decoding="async" src="image/service-img3.png" alt="image">
                 </div>
             </div>
             <div class="col-lg-6 col-md-12 col-sm-12 mt-4">

@@ -192,7 +192,7 @@ include('header.php'); ?>
             <?php $i++; } ?>
             <!-- <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
                 <div class="services-main-img">
-                    <img src="image/service-img.jpeg" alt="image">
+                    <img loading="lazy" decoding="async" src="image/service-img.jpeg" alt="image">
                 </div>
             </div>
             <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
@@ -218,14 +218,14 @@ include('header.php'); ?>
             </div>
             <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
                 <div class="services-main-img">
-                    <img src="image/service-img2.png" alt="image">
+                    <img loading="lazy" decoding="async" src="image/service-img2.png" alt="image">
                 </div>
             </div>
 
 
             <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
                 <div class="services-main-img">
-                    <img src="image/service-img3.png" alt="image">
+                    <img loading="lazy" decoding="async" src="image/service-img3.png" alt="image">
                 </div>
             </div>
             <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
@@ -265,7 +265,7 @@ include('header.php'); ?>
         <div class="row">
             <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
                 <div class="reasons-main-img">
-                    <img src="<?php echo Site_Url; ?>image/reasons-img.jpg" alt="reasons-img">
+                    <img loading="lazy" decoding="async" src="<?php echo Site_Url; ?>image/reasons-img.jpg" alt="reasons-img">
                 </div>
             </div>
             <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
@@ -273,7 +273,7 @@ include('header.php'); ?>
 
                 <div class="main-reasons-text d-flex gap-3">
                     <div class="reasons-main-icon">
-                        <img src="<?php echo Site_Url; ?>image/icon/positive-icon.svg" alt="icon">
+                        <img loading="lazy" decoding="async" src="<?php echo Site_Url; ?>image/icon/positive-icon.svg" alt="icon">
                     </div>
                     <div class="reasons-main-text">
                         <p class="reasons-title">100% Positive Feedback</p>
@@ -283,7 +283,7 @@ include('header.php'); ?>
 
                 <div class="main-reasons-text d-flex gap-3">
                     <div class="reasons-main-icon">
-                        <img src="<?php echo Site_Url; ?>image/icon/team-icon.svg" alt="icon">
+                        <img loading="lazy" decoding="async" src="<?php echo Site_Url; ?>image/icon/team-icon.svg" alt="icon">
                     </div>
                     <div class="reasons-main-text">
                         <p class="reasons-title">Team Approach</p>
@@ -293,7 +293,7 @@ include('header.php'); ?>
 
                 <div class="main-reasons-text d-flex gap-3">
                     <div class="reasons-main-icon">
-                        <img src="<?php echo Site_Url; ?>image/icon/technology-icon1.svg" alt="icon">
+                        <img loading="lazy" decoding="async" src="<?php echo Site_Url; ?>image/icon/technology-icon1.svg" alt="icon">
                     </div>
                     <div class="reasons-main-text">
                         <p class="reasons-title">3D Vectra Technology</p>
@@ -347,7 +347,7 @@ include('header.php'); ?>
          <div class="col-lg-6 col-md-12 col-sm-12 mt-4">
             <div class="d-flex align-items-end">
                 <div class="main-services-form-img">
-                    <img src="<?php echo Site_Url; ?>image/services-form-img.jpeg" alt="image">
+                    <img loading="lazy" decoding="async" src="<?php echo Site_Url; ?>image/services-form-img.jpeg" alt="image">
                 </div>
             </div>
          </div>
